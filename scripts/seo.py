@@ -109,7 +109,7 @@ def render_metadata(source, config, copy, language, base):
     head = re.sub(r'<title\b[^>]*>.*?</title>', '<title>' + escape(title) + '</title>', head, flags=re.S)
     route = LANGS[language][3]
     url = base + route if base else None
-    image = (base or '') + config['social_image']
+    image = (base or '') + config.get('social_images', {}).get(language, config['social_image'])
     tags = ['<!-- SEO:START -->', '<meta name="description" content="'+escape(description, quote=True)+'">',
             '<meta name="robots" content="index,follow,max-image-preview:large">']
     for key, value in {'og:title':title,'og:description':description,'og:type':'website','og:site_name':config['name'],

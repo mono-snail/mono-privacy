@@ -175,14 +175,15 @@
   .release-version::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(48,199,109,.13)}
   .release-head h2{margin-bottom:0}
   .release-head p{margin-bottom:0;color:var(--muted);font-size:17px;line-height:1.72}
+  .release-media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 26px}
+  .release-media figure{margin:0;min-width:0}
+  .release-media img{display:block;width:100%;height:auto;border-radius:18px;background:#eaf4ff}
+  .release-media figcaption{margin:10px 2px 0;font-weight:650;font-size:14px;color:var(--ink)}
+  @media(max-width:620px){.release-media{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.release-media img{border-radius:10px}.release-media figcaption{font-size:12px;line-height:1.4}}
   .release-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
   .release-card{
     min-height:214px;padding:20px;border:1px solid #dce7f1;border-radius:22px;background:rgba(255,255,255,.88);
     box-shadow:0 14px 34px rgba(28,54,83,.055);
-  }
-  .release-index{
-    width:34px;height:34px;display:grid;place-items:center;margin-bottom:18px;border-radius:12px;color:var(--blue);
-    background:#eaf4ff;font:850 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
   }
   .release-card strong{display:block;margin-bottom:8px;font-size:16px;line-height:1.25;letter-spacing:-.02em}
   .release-card p{margin-bottom:0;color:var(--muted);font-size:13px;line-height:1.58}
@@ -392,19 +393,19 @@
 </style>
 
 <!-- SEO:START -->
-<meta name="description" content="用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。">
+<meta name="description" content="用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:title" content="iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy">
-<meta property="og:description" content="用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。">
+<meta property="og:description" content="用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MonoProxy">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:image" content="https://proxy.monoware.app/images/proxy-topology.jpg">
-<meta property="og:image:alt" content="用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。">
+<meta property="og:image" content="https://proxy.monoware.app/images/release-321/share-zh.jpg">
+<meta property="og:image:alt" content="用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy">
-<meta name="twitter:description" content="用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。">
-<meta name="twitter:image" content="https://proxy.monoware.app/images/proxy-topology.jpg">
+<meta name="twitter:description" content="用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。">
+<meta name="twitter:image" content="https://proxy.monoware.app/images/release-321/share-zh.jpg">
 <link rel="canonical" href="https://proxy.monoware.app/zh-hant/">
 <meta property="og:url" content="https://proxy.monoware.app/zh-hant/">
 <link rel="alternate" hreflang="en" href="https://proxy.monoware.app/">
@@ -413,7 +414,7 @@
 <link rel="alternate" hreflang="ja" href="https://proxy.monoware.app/ja/">
 <link rel="alternate" hreflang="ko" href="https://proxy.monoware.app/ko/">
 <link rel="alternate" hreflang="x-default" href="https://proxy.monoware.app/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy", "description": "用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。", "inLanguage": "zh-Hant", "url": "https://proxy.monoware.app/zh-hant/"}, {"operatingSystem": "iOS 15 or later", "applicationCategory": "DeveloperApplication", "softwareVersion": "2.8.3", "installUrl": "https://apps.apple.com/app/id6748090836", "sameAs": ["https://apps.apple.com/app/id6748090836"], "featureList": ["Local HTTP, HTTPS CONNECT and SOCKS5 proxy server", "PAC configuration", "Proxy authentication", "Device traffic and connection diagnostics"], "name": "MonoProxy", "description": "用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。", "url": "https://proxy.monoware.app/zh-hant/", "@type": "SoftwareApplication"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy", "description": "用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。", "inLanguage": "zh-Hant", "url": "https://proxy.monoware.app/zh-hant/"}, {"operatingSystem": "iOS 15 or later", "applicationCategory": "DeveloperApplication", "softwareVersion": "2.9.3", "installUrl": "https://apps.apple.com/app/id6748090836", "sameAs": ["https://apps.apple.com/app/id6748090836"], "featureList": ["Local HTTP, HTTPS CONNECT and SOCKS5 proxy server", "PAC configuration", "Proxy authentication", "Device traffic and connection diagnostics"], "name": "MonoProxy", "description": "用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。", "url": "https://proxy.monoware.app/zh-hant/", "@type": "SoftwareApplication"}]}</script>
 <!-- SEO:END -->
 </head>
 <body>
@@ -453,10 +454,10 @@
       <div class="hero-copy">
         <span class="kicker" data-i18n="hero.kicker">MonoProxy，適用於 iPhone 與 iPad</span>
         <h1>
-          <span data-i18n="hero.line1">iPhone 代理伺服器。</span><br>
+          <span data-i18n="hero.line1">把 iPhone 變成區域網路代理。</span><br>
           <span class="gradient" data-i18n="hero.line2">HTTP · SOCKS5</span>
         </h1>
-        <p data-i18n="hero.body">在 iPhone 上啟動 HTTP、HTTPS CONNECT 與 SOCKS 代理，讓同一區域網路的 Mac、Windows 與測試裝置連接。連了哪些裝置、流量是否確實經過，都能看清。</p>
+        <p data-i18n="hero.body">讓同一網路上的 Mac、Windows 電腦或其他裝置連線。HTTP 和 SOCKS5 共用一個位址，有流量通過後即可在手機上確認。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/us/app/monoproxy/id6748090836?ppid=3a2defaf-7841-48f9-b45c-ec305ba267ef&amp;pt=127849696&amp;ct=cpp_home_250&amp;mt=8" target="_blank" rel="noopener" data-i18n="action.appstore">前往 App Store</a>
           <a class="button secondary" href="#mac" data-i18n="action.explore">讓 Mac 連接更省心</a>
@@ -499,36 +500,45 @@
     <div class="wrap release-panel">
       <div class="release-head">
         <div>
-          <span class="release-version" data-i18n="release.version">本次更新</span>
-          <h2 data-i18n="release.title">看清連線，管好每台裝置。</h2>
+          <span class="release-version" data-i18n="release.version">3.2.1 更新預覽</span>
+          <h2 data-i18n="release.title">分享代理，掌握權限與流量</h2>
         </div>
-        <p data-i18n="release.body">帶來更細緻的裝置管理與工作階段分析、更清楚的連線診斷，以及更便捷的設定匯入匯出。同步完善網路復原、音訊處理與執行保護。</p>
+        <p data-i18n="release.body">給訪客臨時存取權限、選擇哪些網站使用代理，也可為透過行動網路轉送的流量設定上限。</p>
+      </div>
+      <div class="release-media">
+        <figure>
+          <img src="../images/release-321/home-zh.jpg" data-image-en="../images/release-321/home-en.jpg" data-image-zh="../images/release-321/home-zh.jpg" data-i18n-alt="release.preview1" alt="連線裝置" width="660" height="640" loading="lazy" decoding="async">
+          <figcaption data-i18n="release.preview1">連線裝置</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/release-321/guests-zh.jpg" data-image-en="../images/release-321/guests-en.jpg" data-image-zh="../images/release-321/guests-zh.jpg" data-i18n-alt="release.preview2" alt="臨時訪客存取" width="660" height="640" loading="lazy" decoding="async">
+          <figcaption data-i18n="release.preview2">臨時訪客存取</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/release-321/mobile-zh.jpg" data-image-en="../images/release-321/mobile-en.jpg" data-image-zh="../images/release-321/mobile-zh.jpg" data-i18n-alt="release.preview3" alt="行動網路出口與流量上限" width="660" height="640" loading="lazy" decoding="async">
+          <figcaption data-i18n="release.preview3">行動網路出口與流量上限</figcaption>
+        </figure>
       </div>
       <div class="release-grid">
         <article class="release-card">
-          <div class="release-index">01</div>
-          <strong data-i18n="release.card1Title">更完整的裝置工作台</strong>
-          <p data-i18n="release.card1Body">新增狀態篩選、裝置詳細資訊與關聯工作階段入口，支援匯出篩選後的裝置記錄。</p>
+          <strong data-i18n="release.card1Title">給訪客獨立的臨時權限</strong>
+          <p data-i18n="release.card1Body">設定訪客可用多久和多少流量，也可隨時暫停或撤銷。</p>
         </article>
         <article class="release-card">
-          <div class="release-index">02</div>
-          <strong data-i18n="release.card2Title">新增工作階段分析</strong>
-          <p data-i18n="release.card2Body">依協定與目標彙整篩選後的快照，再查看或匯出對應記錄。</p>
+          <strong data-i18n="release.card2Title">選擇哪些網站使用代理</strong>
+          <p data-i18n="release.card2Body">產生獨立的 PAC 連結，讓選取的網站使用 MonoProxy 或直接連線。</p>
         </article>
         <article class="release-card">
-          <div class="release-index">03</div>
-          <strong data-i18n="release.card3Title">更清楚的連線診斷</strong>
-          <p data-i18n="release.card3Body">依階段與結果篩選診斷記錄，查看資源狀態，分享前預覽去識別化報告。</p>
+          <strong data-i18n="release.card3Title">使用行動網路出口並限制流量</strong>
+          <p data-i18n="release.card3Body">電腦仍透過區域網路連到 iPhone，由 iPhone 使用行動網路轉送，達到上限即停止。</p>
         </article>
         <article class="release-card">
-          <div class="release-index">04</div>
-          <strong data-i18n="release.card4Title">更好用的設定庫</strong>
-          <p data-i18n="release.card4Body">搜尋和排序設定，預覽匯入變更，選擇匯出內容，複製設定時不複製密碼。</p>
+          <strong data-i18n="release.card4Title">掌握每台裝置的用量</strong>
+          <p data-i18n="release.card4Body">常駐儀表板顯示即時流量，也可為單台裝置限制下載速度。</p>
         </article>
         <article class="release-card">
-          <div class="release-index">05</div>
-          <strong data-i18n="release.card5Title">復原與執行細節改進</strong>
-          <p data-i18n="release.card5Body">完善網路切換後的服務復原，最佳化音訊處理、驗證保護與並行資源管理。</p>
+          <strong data-i18n="release.card5Title">比較 Wi-Fi 與行動網路</strong>
+          <p data-i18n="release.card5Body">比較回應時間與網站連線狀況，並在 App 中查看近期代理用量。</p>
         </article>
       </div>
     </div>
@@ -739,7 +749,7 @@
     </div>
   </section>
 
-<section class="section setup-faq" id="proxy-setup" aria-labelledby="proxy-setup-title"><div class="wrap"><div class="section-head"><h2 id="proxy-setup-title" data-i18n="seo.title">iPhone 代理設定：HTTP 與 SOCKS5</h2><p class="lead" data-i18n="seo.body">讓附近裝置連接 iPhone 上執行的代理伺服器，依用戶端支援的協定選擇連線方式。</p></div><div class="setup-faq-list"><details><summary data-i18n="seo.q1">iPhone 可以作為 SOCKS5 代理伺服器嗎？</summary><p data-i18n="seo.a1">可以。在 MonoProxy 中啟用 SOCKS，並在用戶端填寫 App 顯示的位址與共用服務連接埠。若啟用驗證，用戶端須填寫同一組代理憑證。兩端需要位於可互相存取的同一區域網路。</p></details><details><summary data-i18n="seo.q2">Mac 或 Windows 如何連接 iPhone 代理？</summary><p data-i18n="seo.a2">啟動 MonoProxy，在用戶端的 HTTP 代理設定中填寫位址與連接埠，或使用 PAC 設定。Mac 上也能透過 Proxy伴侶自動探索服務並管理符合條件的 App 連線，步驟請見設定指南。</p></details><details><summary data-i18n="seo.q3">MonoProxy 是 VPN 還是代理伺服器？</summary><p data-i18n="seo.a3">MonoProxy 是本機 HTTP、HTTPS CONNECT 與 SOCKS 代理伺服器，不提供代管代理或 VPN 網路。用戶端 App 需要使用本機代理位址，或透過相容的桌面代理用戶端連接。</p></details></div><div class="actions"><a class="text-link" href="../guide-macos.html" data-i18n="footer.macos">macOS 指南</a><a class="text-link" href="../guide-windows.html" data-i18n="footer.windows">Windows 指南</a></div></div></section>
+<section class="section setup-faq" id="proxy-setup" aria-labelledby="proxy-setup-title"><div class="wrap"><div class="section-head"><h2 id="proxy-setup-title" data-i18n="seo.title">iPhone 代理設定：HTTP 與 SOCKS5</h2><p class="lead" data-i18n="seo.body">讓附近裝置連接 iPhone 上執行的代理伺服器，依用戶端支援的協定選擇連線方式。</p></div><div class="setup-faq-list"><details><summary data-i18n="seo.q1">iPhone 可以作為 SOCKS5 代理伺服器嗎？</summary><p data-i18n="seo.a1">可以。在 MonoProxy 中啟用 SOCKS，並在用戶端填寫 App 顯示的位址與共用服務連接埠。若啟用驗證，用戶端須填寫同一組代理憑證。兩端需要位於可互相存取的同一區域網路。</p></details><details><summary data-i18n="seo.q2">Mac 或 Windows 如何連接 iPhone 代理？</summary><p data-i18n="seo.a2">啟動 MonoProxy，在用戶端的 HTTP 代理設定中填寫位址與連接埠，或使用 PAC 設定。Mac 上也能透過 Proxy伴侶自動探索服務並管理符合條件的 App 連線，步驟請見設定指南。</p></details><details><summary data-i18n="seo.q3">MonoProxy 是 VPN 還是代理伺服器？</summary><p data-i18n="seo.a3">MonoProxy 是本機 HTTP、HTTPS CONNECT 與 SOCKS 代理伺服器，不提供代管代理或 VPN 網路。用戶端 App 需要使用本機代理位址，或透過相容的桌面代理用戶端連接。</p></details><details><summary data-i18n="seo.q4">電腦可以保持 Wi-Fi 連線，讓 iPhone 用行動網路轉送嗎？</summary><p data-i18n="seo.a4">可以。啟用行動辦公網路後，電腦繼續連接 iPhone 的區域網路代理位址。iPhone 透過行動網路轉送，達到上限時停止。</p></details></div><div class="actions"><a class="text-link" href="../guide-macos.html" data-i18n="footer.macos">macOS 指南</a><a class="text-link" href="../guide-windows.html" data-i18n="footer.windows">Windows 指南</a></div></div></section>
   <section class="cta-band">
     <div class="wrap">
       <h2 data-i18n="cta.title">讓 iPhone 成為你的本地代理中心。</h2>
@@ -775,7 +785,7 @@
   const translations = {
   "en": {
     "metaTitle": "iPhone Proxy Server: HTTP & SOCKS5 | MonoProxy",
-    "metaDescription": "Run an HTTP and SOCKS5 proxy server on iPhone or iPad. Connect Mac and Windows devices on the same local network with PAC setup, authentication and traffic diagnostics.",
+    "metaDescription": "Connect a Mac or PC to an iPhone or iPad HTTP and SOCKS5 proxy. Share access, choose website routes and monitor traffic on your local network.",
     "nav.latest": "What’s new",
     "nav.flow": "How it works",
     "nav.features": "Features",
@@ -783,9 +793,9 @@
     "nav.guides": "Setup guides",
     "nav.support": "Support",
     "hero.kicker": "MonoProxy for iPhone and iPad",
-    "hero.line1": "An iPhone proxy server.",
+    "hero.line1": "Turn your iPhone into a local proxy.",
     "hero.line2": "HTTP and SOCKS5.",
-    "hero.body": "Run an HTTP, HTTPS CONNECT and SOCKS proxy on your iPhone. Connect your Mac, Windows PC or test devices on the same local network, then see their connections and real traffic.",
+    "hero.body": "Connect a Mac, Windows PC or another device on the same network. MonoProxy gives you one address for HTTP and SOCKS5 and shows when traffic starts flowing.",
     "action.appstore": "View on the App Store",
     "action.explore": "Make Mac setup easier",
     "hero.fact1": "One port, multiple protocols",
@@ -793,19 +803,19 @@
     "hero.fact3": "One purchase. No subscription.",
     "hero.liveTitle": "Your proxy, in view",
     "hero.liveBody": "Devices, traffic and connection evidence.",
-    "release.version": "What’s new",
-    "release.title": "See the connection. Manage every device.",
-    "release.body": "Explore richer device details, session analysis and connection diagnostics, plus easier profile imports and exports. Network recovery, audio handling and runtime safeguards have also been refined.",
-    "release.card1Title": "A fuller device workspace",
-    "release.card1Body": "Filter by state, open device details and related sessions, and export the filtered device records.",
-    "release.card2Title": "Analyse sessions",
-    "release.card2Body": "Group filtered snapshots by protocol and destination, then inspect or export the underlying records.",
-    "release.card3Title": "More useful diagnostics",
-    "release.card3Body": "Filter diagnostic records by stage and result, inspect resource status and preview a redacted report before sharing.",
-    "release.card4Title": "A better profile library",
-    "release.card4Body": "Search and sort profiles, preview import changes, choose exports and duplicate a configuration without copying its password.",
-    "release.card5Title": "Recovery and runtime refinements",
-    "release.card5Body": "Improve service recovery after network changes, with refinements to audio handling, authentication safeguards and resource management.",
+    "release.version": "3.2.1 preview",
+    "release.title": "A local proxy you can share on your terms",
+    "release.body": "Share access for a short time. Choose which sites use the proxy. Set a data limit when routing through cellular.",
+    "release.card1Title": "Give guests their own access",
+    "release.card1Body": "Set when a guest’s access expires and how much data they can use. Pause or revoke access at any time.",
+    "release.card2Title": "Choose which websites use the proxy",
+    "release.card2Body": "Create a separate PAC link that sends selected sites through MonoProxy or lets them connect directly.",
+    "release.card3Title": "Use cellular with a data limit",
+    "release.card3Body": "Keep the computer connected to the iPhone on the local network, while the iPhone sends proxy traffic over cellular.",
+    "release.card4Title": "See what each device is using",
+    "release.card4Body": "Open Desk Monitor for live traffic and set a download limit for an individual device.",
+    "release.card5Title": "Check Wi-Fi and cellular",
+    "release.card5Body": "Compare response times and check a website on each network. View recent proxy usage in the app.",
     "flow.kicker": "A clear connection path",
     "flow.title": "Start it. Connect it. Know it works.",
     "flow.body": "MonoProxy keeps “the port is open” separate from “a client is connected” and “traffic really moved,” so every status has a precise meaning.",
@@ -930,11 +940,16 @@
     "seo.q2": "How do I set up an iPhone proxy on Mac or Windows?",
     "seo.a2": "Start MonoProxy, then enter its address and port in your client’s HTTP proxy settings or use the PAC setup. On Mac, Proxy Companion can discover the service and route eligible apps. The setup guides explain each option.",
     "seo.q3": "Is MonoProxy a VPN or a proxy server?",
-    "seo.a3": "MonoProxy is a local HTTP, HTTPS CONNECT and SOCKS proxy server. It does not supply a hosted proxy or VPN network. Client apps must use the local proxy endpoint, or connect through a compatible desktop proxy client."
+    "seo.a3": "MonoProxy is a local HTTP, HTTPS CONNECT and SOCKS proxy server. It does not supply a hosted proxy or VPN network. Client apps must use the local proxy endpoint, or connect through a compatible desktop proxy client.",
+    "release.preview1": "Connect devices",
+    "release.preview2": "Temporary guest access",
+    "release.preview3": "Cellular with a data limit",
+    "seo.q4": "Can my computer stay on Wi-Fi while the iPhone uses cellular?",
+    "seo.a4": "Yes. With Mobile Work enabled, the computer keeps using the iPhone’s local proxy address. The iPhone requires cellular for outbound proxy traffic and stops forwarding when the traffic limit is reached."
   },
   "zh": {
     "metaTitle": "iPhone 代理服务器：HTTP、SOCKS5 与局域网代理 | MonoProxy",
-    "metaDescription": "用 MonoProxy 将 iPhone 或 iPad 变成 HTTP、SOCKS5 代理服务器，让同一局域网的 Mac、Windows 设备连接使用。支持 PAC 配置、代理认证、设备流量和连接诊断。",
+    "metaDescription": "用 iPhone 或 iPad 搭建局域网 HTTP、SOCKS5 代理，让 Mac 和 Windows 接入。支持设备流量查看、代理认证与 PAC 设置。",
     "nav.latest": "本次更新",
     "nav.flow": "工作方式",
     "nav.features": "功能",
@@ -942,9 +957,9 @@
     "nav.guides": "配置指南",
     "nav.support": "支持",
     "hero.kicker": "MonoProxy，适用于 iPhone 和 iPad",
-    "hero.line1": "iPhone 代理服务器。",
+    "hero.line1": "把 iPhone 变成局域网代理。",
     "hero.line2": "HTTP · SOCKS5",
-    "hero.body": "在 iPhone 上开启 HTTP、HTTPS CONNECT 与 SOCKS 代理，让同一局域网的 Mac、Windows 和测试设备接入。连了哪些设备、流量是否真的经过，都能看清。",
+    "hero.body": "让同一网络上的 Mac、Windows 电脑或其他设备连进来。HTTP 和 SOCKS5 共用一个地址，有流量通过后就能在手机上确认。",
     "action.appstore": "前往 App Store",
     "action.explore": "让 Mac 接入更省心",
     "hero.fact1": "一个端口，多种协议",
@@ -952,19 +967,19 @@
     "hero.fact3": "一次购买，无订阅",
     "hero.liveTitle": "代理状态，一眼看清",
     "hero.liveBody": "设备、流量和连接证据，尽在掌握。",
-    "release.version": "本次更新",
-    "release.title": "看清连接，管好每台设备。",
-    "release.body": "带来更细致的设备管理与会话分析、更清楚的连接诊断，以及更便捷的配置导入导出。同步完善网络恢复、音频处理与运行保护。",
-    "release.card1Title": "更完整的设备工作台",
-    "release.card1Body": "新增状态筛选、设备详情与关联会话入口，支持导出筛选后的设备记录。",
-    "release.card2Title": "新增会话分析",
-    "release.card2Body": "按协议与目标汇总筛选后的快照，再查看或导出对应记录。",
-    "release.card3Title": "更清楚的连接诊断",
-    "release.card3Body": "按阶段和结果筛选诊断记录，查看资源状态，分享前预览脱敏报告。",
-    "release.card4Title": "更好用的配置库",
-    "release.card4Body": "搜索和排序配置，预览导入变更，选择导出内容，复制配置时不复制密码。",
-    "release.card5Title": "恢复与运行细节改进",
-    "release.card5Body": "完善网络切换后的服务恢复，优化音频处理、认证保护与并发资源管理。",
+    "release.version": "3.2.1 更新预览",
+    "release.title": "代理共享，随时可控",
+    "release.body": "给访客临时访问权限，决定哪些网站走代理，也能为经蜂窝网络转发的流量设置上限。",
+    "release.card1Title": "给访客单独的临时权限",
+    "release.card1Body": "设置访客能用多久、能用多少流量，也可以随时暂停或撤销。",
+    "release.card2Title": "让指定网站走代理",
+    "release.card2Body": "生成一个独立的 PAC 链接，让选中的网站走 MonoProxy，或让它们直接连接。",
+    "release.card3Title": "控制蜂窝转发用量",
+    "release.card3Body": "电脑仍通过局域网连接 iPhone，由 iPhone 用蜂窝网络转发，并按设定上限停止。",
+    "release.card4Title": "看清每台设备用了多少",
+    "release.card4Body": "常驻仪表盘显示实时流量，也可以给单台设备设置下载限速。",
+    "release.card5Title": "对比 Wi-Fi 和蜂窝网络",
+    "release.card5Body": "查看响应时间，检查同一个网站在两个网络上的连通情况，还能回看近期代理用量。",
     "flow.kicker": "清晰的连接路径",
     "flow.title": "启动、连接，并确认它真的有效。",
     "flow.body": "MonoProxy 将“端口已监听”“客户端已连接”和“流量确实传输”区分开，让每个状态都有准确含义。",
@@ -1089,11 +1104,16 @@
     "seo.q2": "Mac 或 Windows 如何连接 iPhone 代理？",
     "seo.a2": "启动 MonoProxy，在客户端的 HTTP 代理设置中填写地址和端口，或使用 PAC 配置。Mac 上也可以通过 Proxy伴侣自动发现服务并管理符合条件的应用连接，具体步骤见接入指南。",
     "seo.q3": "MonoProxy 是 VPN 还是代理服务器？",
-    "seo.a3": "MonoProxy 是本地 HTTP、HTTPS CONNECT 和 SOCKS 代理服务器，不提供托管代理或 VPN 网络。客户端应用需要使用本地代理地址，或通过兼容的桌面代理客户端接入。"
+    "seo.a3": "MonoProxy 是本地 HTTP、HTTPS CONNECT 和 SOCKS 代理服务器，不提供托管代理或 VPN 网络。客户端应用需要使用本地代理地址，或通过兼容的桌面代理客户端接入。",
+    "release.preview1": "连接设备",
+    "release.preview2": "临时访客访问",
+    "release.preview3": "蜂窝出口与流量上限",
+    "seo.q4": "电脑能继续连 Wi-Fi，让 iPhone 用蜂窝转发吗？",
+    "seo.a4": "可以。启用移动办公网络后，电脑继续连接 iPhone 的局域网代理地址。iPhone 通过蜂窝网络转发，到达上限后停止转发。"
   },
   "ja": {
     "metaTitle": "iPhone プロキシサーバー：HTTP・SOCKS5 | MonoProxy",
-    "metaDescription": "iPhone や iPad で HTTP・SOCKS5 プロキシサーバーを実行。同じローカルネットワークの Mac・Windows から接続でき、PAC 設定、認証、通信診断に対応。",
+    "metaDescription": "iPhone や iPad を HTTP・SOCKS5 プロキシに。Mac や Windows のローカル接続、PAC 設定、認証、通信量の確認に対応。",
     "nav.latest": "最新情報",
     "nav.flow": "使い方",
     "nav.features": "機能",
@@ -1101,9 +1121,9 @@
     "nav.guides": "設定ガイド",
     "nav.support": "サポート",
     "hero.kicker": "iPhone・iPad のための MonoProxy",
-    "hero.line1": "iPhone をプロキシサーバーに。",
+    "hero.line1": "iPhone をローカルプロキシに。",
     "hero.line2": "HTTP と SOCKS5。",
-    "hero.body": "iPhone で HTTP、HTTPS CONNECT、SOCKS プロキシを起動。同じローカルネットワークの Mac、Windows PC、テスト端末を接続し、接続状況と実際の通信を確認できます。",
+    "hero.body": "同じネットワークの Mac や Windows PC などを接続。HTTP と SOCKS5 は同じアドレスを使い、通信が始まったことも確認できます。",
     "action.appstore": "App Store で見る",
     "action.explore": "Mac の接続をもっと簡単に",
     "hero.fact1": "1つのポートで複数プロトコル",
@@ -1111,19 +1131,19 @@
     "hero.fact3": "買い切り。サブスクなし。",
     "hero.liveTitle": "プロキシの状態をひと目で",
     "hero.liveBody": "デバイス、通信量、接続の確認を一か所に。",
-    "release.version": "今回のアップデート",
-    "release.title": "接続を把握し、デバイスを管理。",
-    "release.body": "デバイス詳細、セッション分析、接続診断を拡充し、設定の読み込みと書き出しを使いやすくしました。ネットワーク復旧、音声処理、実行時の保護も改善しています。",
-    "release.card1Title": "デバイス管理を拡充",
-    "release.card1Body": "状態での絞り込み、デバイス詳細、関連セッションへの移動、絞り込んだ記録の書き出しに対応。",
-    "release.card2Title": "セッション分析を追加",
-    "release.card2Body": "絞り込んだスナップショットをプロトコルと接続先で集計し、記録を確認・書き出しできます。",
-    "release.card3Title": "診断をさらに詳しく",
-    "release.card3Body": "段階と結果で診断記録を絞り込み、リソース状態を確認。共有前に匿名化レポートをプレビューできます。",
-    "release.card4Title": "設定ライブラリを改善",
-    "release.card4Body": "検索・並べ替え、読み込み変更のプレビュー、選択した設定の書き出し、パスワードを含めない複製に対応。",
-    "release.card5Title": "復旧と実行処理を改善",
-    "release.card5Body": "ネットワーク変更後の復旧を改善し、音声処理、認証の保護、リソース管理を見直しました。",
+    "release.version": "3.2.1 の新機能プレビュー",
+    "release.title": "アクセスと通信量を自分で管理",
+    "release.body": "ゲスト用の一時アクセス、サイトごとの振り分け、モバイル回線を使うときの通信量上限を追加しました。",
+    "release.card1Title": "ゲストに一時アクセスを付与",
+    "release.card1Body": "期限と通信量を設定し、いつでも一時停止や取り消しができます。",
+    "release.card2Title": "プロキシを使うサイトを選択",
+    "release.card2Body": "専用の PAC リンクで、選んだサイトを MonoProxy 経由または直接接続に振り分けます。",
+    "release.card3Title": "モバイル回線と通信量上限",
+    "release.card3Body": "パソコンはローカルネットワークで iPhone に接続し、iPhone がモバイル回線で転送します。",
+    "release.card4Title": "端末ごとの通信を確認",
+    "release.card4Body": "卓上モニターで通信量をリアルタイムに確認し、端末ごとのダウンロード速度を制限できます。",
+    "release.card5Title": "Wi-Fi とモバイル回線を比較",
+    "release.card5Body": "応答時間やサイトへの接続を比較し、最近のプロキシ通信量を確認できます。",
     "flow.kicker": "明確な接続フロー",
     "flow.title": "起動し、接続し、動作を確認。",
     "flow.body": "MonoProxy は「ポートが開いている」「クライアントが接続した」「実際にトラフィックが流れた」を分けて表示し、それぞれの状態を正確に伝えます。",
@@ -1248,11 +1268,16 @@
     "seo.q2": "Mac や Windows を iPhone のプロキシに接続するには？",
     "seo.a2": "MonoProxy を起動し、クライアントの HTTP プロキシ設定にアドレスとポートを入力するか、PAC を使います。Mac では Proxy Companion でサービスを検出し、対応する App の接続を管理できます。詳細は設定ガイドをご覧ください。",
     "seo.q3": "MonoProxy は VPN ですか、プロキシサーバーですか？",
-    "seo.a3": "MonoProxy はローカルの HTTP・HTTPS CONNECT・SOCKS プロキシサーバーです。ホスティング型のプロキシや VPN ネットワークは提供しません。クライアント App はローカルのプロキシアドレスを設定するか、対応するデスクトップクライアント経由で接続します。"
+    "seo.a3": "MonoProxy はローカルの HTTP・HTTPS CONNECT・SOCKS プロキシサーバーです。ホスティング型のプロキシや VPN ネットワークは提供しません。クライアント App はローカルのプロキシアドレスを設定するか、対応するデスクトップクライアント経由で接続します。",
+    "release.preview1": "端末を接続",
+    "release.preview2": "ゲストに一時アクセス",
+    "release.preview3": "モバイル回線と通信量上限",
+    "seo.q4": "パソコンは Wi-Fi のまま、iPhone はモバイル回線を使えますか？",
+    "seo.a4": "はい。モバイル作業を有効にすると、パソコンは iPhone のローカルプロキシに接続したまま、iPhone はモバイル回線で転送します。上限に達すると転送を停止します。"
   },
   "ko": {
     "metaTitle": "iPhone 프록시 서버: HTTP·SOCKS5 | MonoProxy",
-    "metaDescription": "iPhone 또는 iPad에서 HTTP·SOCKS5 프록시 서버를 실행하세요. 같은 로컬 네트워크의 Mac·Windows 기기를 연결하고 PAC 설정, 인증, 트래픽 진단을 사용할 수 있습니다.",
+    "metaDescription": "iPhone 또는 iPad에서 HTTP·SOCKS5 프록시 서버를 실행하세요. Mac·Windows 연결, PAC 설정, 프록시 인증과 트래픽 확인을 지원합니다.",
     "nav.latest": "새로운 기능",
     "nav.flow": "작동 방식",
     "nav.features": "기능",
@@ -1260,9 +1285,9 @@
     "nav.guides": "설정 가이드",
     "nav.support": "지원",
     "hero.kicker": "iPhone 및 iPad용 MonoProxy",
-    "hero.line1": "iPhone 프록시 서버.",
+    "hero.line1": "iPhone을 로컬 프록시로 사용하세요.",
     "hero.line2": "HTTP와 SOCKS5.",
-    "hero.body": "iPhone에서 HTTP, HTTPS CONNECT, SOCKS 프록시를 실행하세요. 같은 로컬 네트워크의 Mac, Windows PC, 테스트 기기를 연결하고 연결 상태와 실제 트래픽을 확인하세요.",
+    "hero.body": "같은 네트워크의 Mac, Windows PC 또는 다른 기기를 연결하세요. HTTP와 SOCKS5는 하나의 주소를 사용하며 실제 트래픽도 확인할 수 있습니다.",
     "action.appstore": "App Store에서 보기",
     "action.explore": "Mac 연결을 더 간편하게",
     "hero.fact1": "포트 하나로 여러 프로토콜",
@@ -1270,19 +1295,19 @@
     "hero.fact3": "한 번 구매. 구독 없음.",
     "hero.liveTitle": "프록시 상태를 한눈에",
     "hero.liveBody": "기기, 트래픽, 연결 확인을 한곳에서.",
-    "release.version": "이번 업데이트",
-    "release.title": "연결을 파악하고 기기를 관리하세요.",
-    "release.body": "기기 상세 정보, 세션 분석, 연결 진단을 확장하고 설정 가져오기와 내보내기를 개선했습니다. 네트워크 복구, 오디오 처리, 실행 중 보호도 개선했습니다.",
-    "release.card1Title": "기기 관리 확장",
-    "release.card1Body": "상태별 필터, 기기 상세 정보, 관련 세션 이동, 필터링한 기기 기록 내보내기를 추가했습니다.",
-    "release.card2Title": "세션 분석 추가",
-    "release.card2Body": "필터링한 스냅샷을 프로토콜과 대상별로 집계하고 관련 기록을 확인하거나 내보내세요.",
-    "release.card3Title": "더 자세한 진단",
-    "release.card3Body": "단계와 결과별로 진단을 필터링하고 리소스 상태를 확인하며 공유 전에 익명화 보고서를 미리 볼 수 있습니다.",
-    "release.card4Title": "설정 라이브러리 개선",
-    "release.card4Body": "검색과 정렬, 가져오기 변경 미리 보기, 선택한 항목 내보내기, 비밀번호를 제외한 설정 복제를 지원합니다.",
-    "release.card5Title": "복구 및 실행 처리 개선",
-    "release.card5Body": "네트워크 변경 후 서비스 복구를 개선하고 오디오 처리, 인증 보호, 리소스 관리를 다듬었습니다.",
+    "release.version": "3.2.1 업데이트 미리 보기",
+    "release.title": "접근 권한과 트래픽을 직접 관리",
+    "release.body": "게스트에게 임시 접근을 제공하고, 프록시를 사용하는 사이트와 셀룰러 데이터 한도를 설정하세요.",
+    "release.card1Title": "게스트에게 임시 접근 제공",
+    "release.card1Body": "사용 시간과 데이터 한도를 정하고 언제든 일시 정지하거나 취소할 수 있습니다.",
+    "release.card2Title": "프록시를 사용할 웹사이트 선택",
+    "release.card2Body": "별도 PAC 링크로 선택한 사이트를 MonoProxy를 거치거나 직접 연결하도록 설정할 수 있습니다.",
+    "release.card3Title": "셀룰러로 전송하고 데이터 제한",
+    "release.card3Body": "컴퓨터는 로컬 네트워크로 iPhone에 연결하고 iPhone은 셀룰러로 트래픽을 전송합니다.",
+    "release.card4Title": "기기별 사용량 확인",
+    "release.card4Body": "데스크 모니터로 실시간 트래픽을 확인하고 기기별 다운로드 속도를 제한할 수 있습니다.",
+    "release.card5Title": "Wi-Fi와 셀룰러 비교",
+    "release.card5Body": "두 네트워크의 응답 시간과 웹사이트 연결 상태를 비교하고 최근 사용량을 확인하세요.",
     "flow.kicker": "명확한 연결 경로",
     "flow.title": "시작하고, 연결하고, 작동을 확인하세요.",
     "flow.body": "MonoProxy는 '포트 열림', '클라이언트 연결됨', '실제 트래픽 이동'을 구분해 각 상태의 의미를 정확히 보여줍니다.",
@@ -1407,11 +1432,16 @@
     "seo.q2": "Mac이나 Windows에서 iPhone 프록시에 연결하려면 어떻게 하나요?",
     "seo.a2": "MonoProxy를 시작한 뒤 클라이언트의 HTTP 프록시 설정에 주소와 포트를 입력하거나 PAC를 사용하세요. Mac에서는 Proxy Companion으로 서비스를 검색하고 지원되는 앱 연결을 관리할 수 있습니다. 자세한 방법은 설정 가이드를 확인하세요.",
     "seo.q3": "MonoProxy는 VPN인가요, 프록시 서버인가요?",
-    "seo.a3": "MonoProxy는 로컬 HTTP, HTTPS CONNECT 및 SOCKS 프록시 서버입니다. 호스팅 프록시나 VPN 네트워크를 제공하지 않습니다. 클라이언트 앱에서 로컬 프록시 주소를 사용하거나 호환되는 데스크톱 프록시 클라이언트를 통해 연결해야 합니다."
+    "seo.a3": "MonoProxy는 로컬 HTTP, HTTPS CONNECT 및 SOCKS 프록시 서버입니다. 호스팅 프록시나 VPN 네트워크를 제공하지 않습니다. 클라이언트 앱에서 로컬 프록시 주소를 사용하거나 호환되는 데스크톱 프록시 클라이언트를 통해 연결해야 합니다.",
+    "release.preview1": "기기 연결",
+    "release.preview2": "게스트 임시 접근",
+    "release.preview3": "셀룰러 및 데이터 한도",
+    "seo.q4": "컴퓨터는 Wi-Fi에 연결한 채 iPhone이 셀룰러를 사용할 수 있나요?",
+    "seo.a4": "네. 모바일 작업을 켜면 컴퓨터는 iPhone의 로컬 프록시에 계속 연결됩니다. iPhone은 셀룰러로 전송하며 데이터 한도에 이르면 전달을 멈춥니다."
   },
   "zh-Hant": {
     "metaTitle": "iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy",
-    "metaDescription": "用 MonoProxy 將 iPhone 或 iPad 變成 HTTP、SOCKS5 代理伺服器，讓同一區域網路的 Mac、Windows 裝置連線使用。支援 PAC 設定、代理驗證、裝置流量與連線診斷。",
+    "metaDescription": "用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。",
     "nav.latest": "本次更新",
     "nav.flow": "工作方式",
     "nav.features": "功能",
@@ -1419,9 +1449,9 @@
     "nav.guides": "配置指南",
     "nav.support": "支援",
     "hero.kicker": "MonoProxy，適用於 iPhone 與 iPad",
-    "hero.line1": "iPhone 代理伺服器。",
+    "hero.line1": "把 iPhone 變成區域網路代理。",
     "hero.line2": "HTTP · SOCKS5",
-    "hero.body": "在 iPhone 上啟動 HTTP、HTTPS CONNECT 與 SOCKS 代理，讓同一區域網路的 Mac、Windows 與測試裝置連接。連了哪些裝置、流量是否確實經過，都能看清。",
+    "hero.body": "讓同一網路上的 Mac、Windows 電腦或其他裝置連線。HTTP 和 SOCKS5 共用一個位址，有流量通過後即可在手機上確認。",
     "action.appstore": "前往 App Store",
     "action.explore": "讓 Mac 連接更省心",
     "hero.fact1": "一個連接埠，多種協定",
@@ -1429,19 +1459,19 @@
     "hero.fact3": "一次購買，無訂閱",
     "hero.liveTitle": "代理狀態，一目瞭然",
     "hero.liveBody": "裝置、流量與連線證據，盡在掌握。",
-    "release.version": "本次更新",
-    "release.title": "看清連線，管好每台裝置。",
-    "release.body": "帶來更細緻的裝置管理與工作階段分析、更清楚的連線診斷，以及更便捷的設定匯入匯出。同步完善網路復原、音訊處理與執行保護。",
-    "release.card1Title": "更完整的裝置工作台",
-    "release.card1Body": "新增狀態篩選、裝置詳細資訊與關聯工作階段入口，支援匯出篩選後的裝置記錄。",
-    "release.card2Title": "新增工作階段分析",
-    "release.card2Body": "依協定與目標彙整篩選後的快照，再查看或匯出對應記錄。",
-    "release.card3Title": "更清楚的連線診斷",
-    "release.card3Body": "依階段與結果篩選診斷記錄，查看資源狀態，分享前預覽去識別化報告。",
-    "release.card4Title": "更好用的設定庫",
-    "release.card4Body": "搜尋和排序設定，預覽匯入變更，選擇匯出內容，複製設定時不複製密碼。",
-    "release.card5Title": "復原與執行細節改進",
-    "release.card5Body": "完善網路切換後的服務復原，最佳化音訊處理、驗證保護與並行資源管理。",
+    "release.version": "3.2.1 更新預覽",
+    "release.title": "分享代理，掌握權限與流量",
+    "release.body": "給訪客臨時存取權限、選擇哪些網站使用代理，也可為透過行動網路轉送的流量設定上限。",
+    "release.card1Title": "給訪客獨立的臨時權限",
+    "release.card1Body": "設定訪客可用多久和多少流量，也可隨時暫停或撤銷。",
+    "release.card2Title": "選擇哪些網站使用代理",
+    "release.card2Body": "產生獨立的 PAC 連結，讓選取的網站使用 MonoProxy 或直接連線。",
+    "release.card3Title": "使用行動網路出口並限制流量",
+    "release.card3Body": "電腦仍透過區域網路連到 iPhone，由 iPhone 使用行動網路轉送，達到上限即停止。",
+    "release.card4Title": "掌握每台裝置的用量",
+    "release.card4Body": "常駐儀表板顯示即時流量，也可為單台裝置限制下載速度。",
+    "release.card5Title": "比較 Wi-Fi 與行動網路",
+    "release.card5Body": "比較回應時間與網站連線狀況，並在 App 中查看近期代理用量。",
     "flow.kicker": "清晰的連接路徑",
     "flow.title": "啟動、連接，並確認它真的有效。",
     "flow.body": "MonoProxy 将“端口已監聽”“客戶端已連接”和“流量確實傳輸”區分開，讓每個狀態都有準確含義。",
@@ -1566,7 +1596,12 @@
     "seo.q2": "Mac 或 Windows 如何連接 iPhone 代理？",
     "seo.a2": "啟動 MonoProxy，在用戶端的 HTTP 代理設定中填寫位址與連接埠，或使用 PAC 設定。Mac 上也能透過 Proxy伴侶自動探索服務並管理符合條件的 App 連線，步驟請見設定指南。",
     "seo.q3": "MonoProxy 是 VPN 還是代理伺服器？",
-    "seo.a3": "MonoProxy 是本機 HTTP、HTTPS CONNECT 與 SOCKS 代理伺服器，不提供代管代理或 VPN 網路。用戶端 App 需要使用本機代理位址，或透過相容的桌面代理用戶端連接。"
+    "seo.a3": "MonoProxy 是本機 HTTP、HTTPS CONNECT 與 SOCKS 代理伺服器，不提供代管代理或 VPN 網路。用戶端 App 需要使用本機代理位址，或透過相容的桌面代理用戶端連接。",
+    "release.preview1": "連線裝置",
+    "release.preview2": "臨時訪客存取",
+    "release.preview3": "行動網路出口與流量上限",
+    "seo.q4": "電腦可以保持 Wi-Fi 連線，讓 iPhone 用行動網路轉送嗎？",
+    "seo.a4": "可以。啟用行動辦公網路後，電腦繼續連接 iPhone 的區域網路代理位址。iPhone 透過行動網路轉送，達到上限時停止。"
   }
 };
 

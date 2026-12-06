@@ -11,11 +11,11 @@
   ],
   "title_key": "metaTitle",
   "description_key": "metaDescription",
-  "social_image": "images/proxy-topology.jpg",
+  "social_image": "images/release-321/share-en.jpg",
   "application": {
     "operatingSystem": "iOS 15 or later",
     "applicationCategory": "DeveloperApplication",
-    "softwareVersion": "2.8.3",
+    "softwareVersion": "2.9.3",
     "installUrl": "https://apps.apple.com/app/id6748090836",
     "sameAs": [
       "https://apps.apple.com/app/id6748090836"
@@ -26,5 +26,9 @@
       "Proxy authentication",
       "Device traffic and connection diagnostics"
     ]
+  },
+  "social_images": {
+    "zh": "images/release-321/share-zh.jpg",
+    "zh-Hant": "images/release-321/share-zh.jpg"
   }
 }
