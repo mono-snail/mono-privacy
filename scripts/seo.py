@@ -53,12 +53,14 @@ class Localize(HTMLParser):
             if key: attrs[attr] = plain(self.copy[key])
         href_key = 'data-href-' + self.language.lower()
         if 'data-href-en' in attrs: attrs['href'] = attrs.get(href_key, attrs['data-href-en'])
-        if tag == 'img':
+        if tag in ('img', 'source'):
             image_lang = 'zh' if self.language.startswith('zh') else 'en'
-            if attrs.get('data-screen'):
+            if tag == 'img' and attrs.get('data-screen'):
                 attrs['src'] = f"images/ios/ios-{attrs['data-screen']}-{image_lang}.webp"
-            elif attrs.get('data-image-' + image_lang):
-                attrs['src'] = attrs['data-image-' + image_lang]
+            elif 'data-image-en' in attrs:
+                localized = attrs.get('data-image-' + self.language.lower())
+                fallback = attrs.get('data-image-' + image_lang, attrs['data-image-en'])
+                attrs['srcset' if tag == 'source' else 'src'] = localized or fallback
         if attrs.get('data-language'):
             selected = attrs['data-language'] == self.language
             if selected: attrs['aria-current'] = 'page'
@@ -67,7 +69,7 @@ class Localize(HTMLParser):
             if attrs['value'] == self.language: attrs['selected'] = None
             else: attrs.pop('selected', None)
         for attr, value in list(attrs.items()):
-            if attr in ('href','src','poster') or attr.startswith(('data-image-','data-href-')):
+            if attr in ('href','src','poster') or (attr == 'srcset' and 'data-image-en' in attrs) or attr.startswith(('data-image-','data-href-')):
                 attrs[attr] = self.local_url(value)
         if attrs != original:
             content = ''.join(' ' + key + ('' if value is None else '="' + escape(value, quote=True) + '"') for key,value in attrs.items())
@@ -114,7 +116,7 @@ def render_metadata(source, config, copy, language, base):
             '<meta name="robots" content="index,follow,max-image-preview:large">']
     for key, value in {'og:title':title,'og:description':description,'og:type':'website','og:site_name':config['name'],
                        'og:locale':LANGS[language][2], 'og:image':image if base else '../'*bool(route)+image,
-                       'og:image:alt':description,'twitter:card':'summary_large_image','twitter:title':title,
+                       'og:image:alt':copy.get(config.get('social_image_alt_key'), description),'twitter:card':'summary_large_image','twitter:title':title,
                        'twitter:description':description,'twitter:image':image if base else '../'*bool(route)+image}.items():
         tags.append('<meta '+('property' if key.startswith('og:') else 'name')+'="'+key+'" content="'+escape(value, quote=True)+'">')
     if url:

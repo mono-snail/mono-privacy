@@ -175,11 +175,15 @@
   .release-version::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(48,199,109,.13)}
   .release-head h2{margin-bottom:0}
   .release-head p{margin-bottom:0;color:var(--muted);font-size:17px;line-height:1.72}
-  .release-media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 26px}
+  .release-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 26px}
+  .guest-feature-diagram{margin:0 0 24px}
+  .guest-feature-diagram img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:18px;background:#091830}
+  @media(max-width:620px){.guest-feature-diagram img{aspect-ratio:4/5;border-radius:12px}}
+  a.hero-fact:hover{color:#fff;border-color:#63d8ee}
   .release-media figure{margin:0;min-width:0}
   .release-media img{display:block;width:100%;height:auto;border-radius:18px;background:#eaf4ff}
   .release-media figcaption{margin:10px 2px 0;font-weight:650;font-size:14px;color:var(--ink)}
-  @media(max-width:620px){.release-media{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.release-media img{border-radius:10px}.release-media figcaption{font-size:12px;line-height:1.4}}
+  @media(max-width:620px){.release-media{gap:8px}.release-media img{border-radius:10px}.release-media figcaption{font-size:12px;line-height:1.4}}
   .release-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
   .release-card{
     min-height:214px;padding:20px;border:1px solid #dce7f1;border-radius:22px;background:rgba(255,255,255,.88);
@@ -400,12 +404,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MonoProxy">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:image" content="https://proxy.monoware.app/images/release-321/share-zh.jpg">
-<meta property="og:image:alt" content="用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。">
+<meta property="og:image" content="https://proxy.monoware.app/images/release-321/guest-accounts/guest-feature-zh-hant.jpg">
+<meta property="og:image:alt" content="三個訪客帳號，各自顯示剩餘時間或已暫停。建立帳號、設定有效時間，到期自動斷線。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy">
 <meta name="twitter:description" content="用 iPhone 或 iPad 架設區域網路 HTTP、SOCKS5 代理，讓 Mac 和 Windows 連線。支援裝置流量監控、代理驗證與 PAC 設定。">
-<meta name="twitter:image" content="https://proxy.monoware.app/images/release-321/share-zh.jpg">
+<meta name="twitter:image" content="https://proxy.monoware.app/images/release-321/guest-accounts/guest-feature-zh-hant.jpg">
 <link rel="canonical" href="https://proxy.monoware.app/zh-hant/">
 <meta property="og:url" content="https://proxy.monoware.app/zh-hant/">
 <link rel="alternate" hreflang="en" href="https://proxy.monoware.app/">
@@ -464,10 +468,10 @@
         </div>
         <div class="hero-facts">
           <span class="hero-fact"><i></i><span data-i18n="hero.fact1">一個連接埠，多種協定</span></span>
-          <span class="hero-fact" data-i18n="hero.fact2">裝置與流量，看得見</span>
+          <a class="hero-fact" href="#latest" data-i18n="hero.fact2">訪客帳號可設有效期限</a>
           <span class="hero-fact" data-i18n="hero.fact3">一次購買，無訂閱</span>
         </div>
-        <p class="hero-assurance" data-i18n="hero.assurance">無需註冊帳號，代理服務在你的裝置上執行。</p>
+        <p class="hero-assurance" data-i18n="hero.assurance">無需註冊 MonoProxy，代理服務在你的裝置上執行。</p>
       </div>
       <div class="phone-stage" aria-label="MonoProxy app preview">
         <div class="orb"></div>
@@ -501,18 +505,20 @@
       <div class="release-head">
         <div>
           <span class="release-version" data-i18n="release.version">3.2.1 更新預覽</span>
-          <h2 data-i18n="release.title">分享代理，掌握權限與流量</h2>
+          <h2 data-i18n="release.title">為每位訪客開立臨時代理帳號</h2>
         </div>
-        <p data-i18n="release.body">給訪客臨時存取權限、選擇哪些網站使用代理，也可為透過行動網路轉送的流量設定上限。</p>
+        <p data-i18n="release.body">為測試或臨時訪客各自開立帳號。每個帳號可設定不同的有效期限，到期自動斷線，也可以隨時暫停或撤銷。</p>
       </div>
+      <figure class="guest-feature-diagram">
+        <picture>
+          <source media="(max-width:620px)" srcset="../images/release-321/guest-accounts/guest-feature-portrait-zh-hant.jpg" width="1080" height="1350" data-image-en="../images/release-321/guest-accounts/guest-feature-portrait-en.jpg" data-image-zh="../images/release-321/guest-accounts/guest-feature-portrait-zh.jpg" data-image-zh-hant="../images/release-321/guest-accounts/guest-feature-portrait-zh-hant.jpg" data-image-ja="../images/release-321/guest-accounts/guest-feature-portrait-ja.jpg" data-image-ko="../images/release-321/guest-accounts/guest-feature-portrait-ko.jpg">
+          <img src="../images/release-321/guest-accounts/guest-feature-zh-hant.jpg" width="1600" height="900" decoding="async" data-image-en="../images/release-321/guest-accounts/guest-feature-en.jpg" data-image-zh="../images/release-321/guest-accounts/guest-feature-zh.jpg" data-image-zh-hant="../images/release-321/guest-accounts/guest-feature-zh-hant.jpg" data-image-ja="../images/release-321/guest-accounts/guest-feature-ja.jpg" data-image-ko="../images/release-321/guest-accounts/guest-feature-ko.jpg" data-i18n-alt="release.preview2" alt="三個訪客帳號，各自顯示剩餘時間或已暫停。建立帳號、設定有效時間，到期自動斷線。">
+        </picture>
+      </figure>
       <div class="release-media">
         <figure>
           <img src="../images/release-321/home-zh.jpg" data-image-en="../images/release-321/home-en.jpg" data-image-zh="../images/release-321/home-zh.jpg" data-i18n-alt="release.preview1" alt="連線裝置" width="660" height="640" loading="lazy" decoding="async">
           <figcaption data-i18n="release.preview1">連線裝置</figcaption>
-        </figure>
-        <figure>
-          <img src="../images/release-321/guests-zh.jpg" data-image-en="../images/release-321/guests-en.jpg" data-image-zh="../images/release-321/guests-zh.jpg" data-i18n-alt="release.preview2" alt="臨時訪客存取" width="660" height="640" loading="lazy" decoding="async">
-          <figcaption data-i18n="release.preview2">臨時訪客存取</figcaption>
         </figure>
         <figure>
           <img src="../images/release-321/mobile-zh.jpg" data-image-en="../images/release-321/mobile-en.jpg" data-image-zh="../images/release-321/mobile-zh.jpg" data-i18n-alt="release.preview3" alt="行動網路出口與流量上限" width="660" height="640" loading="lazy" decoding="async">
@@ -799,13 +805,13 @@
     "action.appstore": "View on the App Store",
     "action.explore": "Make Mac setup easier",
     "hero.fact1": "One port, multiple protocols",
-    "hero.fact2": "See devices and traffic",
+    "hero.fact2": "Guest accounts with time limits",
     "hero.fact3": "One purchase. No subscription.",
     "hero.liveTitle": "Your proxy, in view",
     "hero.liveBody": "Devices, traffic and connection evidence.",
     "release.version": "3.2.1 preview",
-    "release.title": "A local proxy you can share on your terms",
-    "release.body": "Share access for a short time. Choose which sites use the proxy. Set a data limit when routing through cellular.",
+    "release.title": "Temporary proxy access for each guest",
+    "release.body": "Create a separate account for each guest. Their connections close when time runs out, and you can pause or revoke access at any time.",
     "release.card1Title": "Give guests their own access",
     "release.card1Body": "Set when a guest’s access expires and how much data they can use. Pause or revoke access at any time.",
     "release.card2Title": "Choose which websites use the proxy",
@@ -909,7 +915,7 @@
     "image.purple": "MonoProxy purple skin",
     "image.dark": "MonoProxy dark skin",
     "image.mac": "Proxy Companion native Mac workspace with sample data",
-    "hero.assurance": "No account to create. The proxy service runs on your device.",
+    "hero.assurance": "No sign-up required. The proxy runs on your device.",
     "mac.pain1": "Another address to type",
     "mac.result1": "Automatically scan for nearby phone proxies",
     "mac.solution1": "Continuously discover running MonoProxy services on the same local network. Add a discovered service as a configuration and connect; manual address entry is also available.",
@@ -942,7 +948,7 @@
     "seo.q3": "Is MonoProxy a VPN or a proxy server?",
     "seo.a3": "MonoProxy is a local HTTP, HTTPS CONNECT and SOCKS proxy server. It does not supply a hosted proxy or VPN network. Client apps must use the local proxy endpoint, or connect through a compatible desktop proxy client.",
     "release.preview1": "Connect devices",
-    "release.preview2": "Temporary guest access",
+    "release.preview2": "Three guest accounts, each with its own time limit or paused status. Create an account, set a time limit and let it disconnect automatically.",
     "release.preview3": "Cellular with a data limit",
     "seo.q4": "Can my computer stay on Wi-Fi while the iPhone uses cellular?",
     "seo.a4": "Yes. With Mobile Work enabled, the computer keeps using the iPhone’s local proxy address. The iPhone requires cellular for outbound proxy traffic and stops forwarding when the traffic limit is reached."
@@ -963,13 +969,13 @@
     "action.appstore": "前往 App Store",
     "action.explore": "让 Mac 接入更省心",
     "hero.fact1": "一个端口，多种协议",
-    "hero.fact2": "设备与流量，看得见",
+    "hero.fact2": "访客账号可设有效期",
     "hero.fact3": "一次购买，无订阅",
     "hero.liveTitle": "代理状态，一眼看清",
     "hero.liveBody": "设备、流量和连接证据，尽在掌握。",
     "release.version": "3.2.1 更新预览",
-    "release.title": "代理共享，随时可控",
-    "release.body": "给访客临时访问权限，决定哪些网站走代理，也能为经蜂窝网络转发的流量设置上限。",
+    "release.title": "给每位访客一个临时代理账号",
+    "release.body": "给测试或临时访客单独开账号。每个账号可以设置不同的有效时长，到期自动断开，也可以随时暂停或撤销。",
     "release.card1Title": "给访客单独的临时权限",
     "release.card1Body": "设置访客能用多久、能用多少流量，也可以随时暂停或撤销。",
     "release.card2Title": "让指定网站走代理",
@@ -1073,7 +1079,7 @@
     "image.purple": "MonoProxy 紫色皮肤",
     "image.dark": "MonoProxy 深色皮肤",
     "image.mac": "MonoProxy Companion Mac 原生工作台，使用示例数据",
-    "hero.assurance": "无需注册账号，代理服务运行在你的设备上。",
+    "hero.assurance": "无需注册 MonoProxy，代理服务运行在你的设备上。",
     "mac.pain1": "地址总要手动填写",
     "mac.result1": "自动扫描附近的手机代理",
     "mac.solution1": "持续发现同一局域网中已开启的 MonoProxy 服务，添加为配置后连接。也可以手动输入地址。",
@@ -1106,7 +1112,7 @@
     "seo.q3": "MonoProxy 是 VPN 还是代理服务器？",
     "seo.a3": "MonoProxy 是本地 HTTP、HTTPS CONNECT 和 SOCKS 代理服务器，不提供托管代理或 VPN 网络。客户端应用需要使用本地代理地址，或通过兼容的桌面代理客户端接入。",
     "release.preview1": "连接设备",
-    "release.preview2": "临时访客访问",
+    "release.preview2": "三个访客账号，各自显示剩余时间或已暂停。创建账号、设置有效时长，到期自动断开。",
     "release.preview3": "蜂窝出口与流量上限",
     "seo.q4": "电脑能继续连 Wi-Fi，让 iPhone 用蜂窝转发吗？",
     "seo.a4": "可以。启用移动办公网络后，电脑继续连接 iPhone 的局域网代理地址。iPhone 通过蜂窝网络转发，到达上限后停止转发。"
@@ -1127,13 +1133,13 @@
     "action.appstore": "App Store で見る",
     "action.explore": "Mac の接続をもっと簡単に",
     "hero.fact1": "1つのポートで複数プロトコル",
-    "hero.fact2": "デバイスと通信量を確認",
+    "hero.fact2": "有効期限付きゲストアカウント",
     "hero.fact3": "買い切り。サブスクなし。",
     "hero.liveTitle": "プロキシの状態をひと目で",
     "hero.liveBody": "デバイス、通信量、接続の確認を一か所に。",
     "release.version": "3.2.1 の新機能プレビュー",
-    "release.title": "アクセスと通信量を自分で管理",
-    "release.body": "ゲスト用の一時アクセス、サイトごとの振り分け、モバイル回線を使うときの通信量上限を追加しました。",
+    "release.title": "ゲストごとに一時プロキシアカウント",
+    "release.body": "テストや一時利用向けに、ゲストごとにアカウントを作成できます。期限が切れると自動で切断され、いつでも一時停止や無効化ができます。",
     "release.card1Title": "ゲストに一時アクセスを付与",
     "release.card1Body": "期限と通信量を設定し、いつでも一時停止や取り消しができます。",
     "release.card2Title": "プロキシを使うサイトを選択",
@@ -1237,7 +1243,7 @@
     "image.purple": "MonoProxy パープルテーマ",
     "image.dark": "MonoProxy ダークテーマ",
     "image.mac": "MonoProxy Companion Mac ネイティブ画面、サンプルデータ",
-    "hero.assurance": "アカウント登録は不要。プロキシサービスは手元のデバイスで動作します。",
+    "hero.assurance": "MonoProxy への登録は不要。プロキシは手元のデバイスで動作します。",
     "mac.pain1": "アドレスを毎回入力",
     "mac.result1": "近くの iPhone プロキシを自動検出",
     "mac.solution1": "同じローカルネットワーク上の起動中の MonoProxy を継続的に検出。設定として追加して接続できます。アドレスの手動入力も可能です。",
@@ -1270,7 +1276,7 @@
     "seo.q3": "MonoProxy は VPN ですか、プロキシサーバーですか？",
     "seo.a3": "MonoProxy はローカルの HTTP・HTTPS CONNECT・SOCKS プロキシサーバーです。ホスティング型のプロキシや VPN ネットワークは提供しません。クライアント App はローカルのプロキシアドレスを設定するか、対応するデスクトップクライアント経由で接続します。",
     "release.preview1": "端末を接続",
-    "release.preview2": "ゲストに一時アクセス",
+    "release.preview2": "3つのゲストアカウントに、残り時間または一時停止中の状態を表示。作成時に有効時間を設定すると、期限切れで自動切断されます。",
     "release.preview3": "モバイル回線と通信量上限",
     "seo.q4": "パソコンは Wi-Fi のまま、iPhone はモバイル回線を使えますか？",
     "seo.a4": "はい。モバイル作業を有効にすると、パソコンは iPhone のローカルプロキシに接続したまま、iPhone はモバイル回線で転送します。上限に達すると転送を停止します。"
@@ -1291,13 +1297,13 @@
     "action.appstore": "App Store에서 보기",
     "action.explore": "Mac 연결을 더 간편하게",
     "hero.fact1": "포트 하나로 여러 프로토콜",
-    "hero.fact2": "기기와 트래픽 확인",
+    "hero.fact2": "만료 시간을 정하는 게스트 계정",
     "hero.fact3": "한 번 구매. 구독 없음.",
     "hero.liveTitle": "프록시 상태를 한눈에",
     "hero.liveBody": "기기, 트래픽, 연결 확인을 한곳에서.",
     "release.version": "3.2.1 업데이트 미리 보기",
-    "release.title": "접근 권한과 트래픽을 직접 관리",
-    "release.body": "게스트에게 임시 접근을 제공하고, 프록시를 사용하는 사이트와 셀룰러 데이터 한도를 설정하세요.",
+    "release.title": "게스트마다 임시 프록시 계정 만들기",
+    "release.body": "테스트나 임시 사용자마다 계정을 만들 수 있습니다. 계정별로 시간을 정하면 만료 시 연결이 자동으로 끊기며, 언제든 일시 중지하거나 해지할 수 있습니다.",
     "release.card1Title": "게스트에게 임시 접근 제공",
     "release.card1Body": "사용 시간과 데이터 한도를 정하고 언제든 일시 정지하거나 취소할 수 있습니다.",
     "release.card2Title": "프록시를 사용할 웹사이트 선택",
@@ -1401,7 +1407,7 @@
     "image.purple": "MonoProxy 보라색 테마",
     "image.dark": "MonoProxy 다크 테마",
     "image.mac": "MonoProxy Companion Mac 네이티브 화면, 예시 데이터",
-    "hero.assurance": "계정 등록 없이 기기에서 프록시 서비스를 실행합니다.",
+    "hero.assurance": "MonoProxy 가입 없이 기기에서 프록시를 실행합니다.",
     "mac.pain1": "주소를 매번 직접 입력",
     "mac.result1": "주변 iPhone 프록시 자동 검색",
     "mac.solution1": "같은 로컬 네트워크에서 실행 중인 MonoProxy를 계속 검색합니다. 설정으로 추가해 연결하거나 주소를 직접 입력할 수 있습니다.",
@@ -1434,7 +1440,7 @@
     "seo.q3": "MonoProxy는 VPN인가요, 프록시 서버인가요?",
     "seo.a3": "MonoProxy는 로컬 HTTP, HTTPS CONNECT 및 SOCKS 프록시 서버입니다. 호스팅 프록시나 VPN 네트워크를 제공하지 않습니다. 클라이언트 앱에서 로컬 프록시 주소를 사용하거나 호환되는 데스크톱 프록시 클라이언트를 통해 연결해야 합니다.",
     "release.preview1": "기기 연결",
-    "release.preview2": "게스트 임시 접근",
+    "release.preview2": "게스트 계정 3개에 각각 남은 시간 또는 일시 중지 상태가 표시됩니다. 계정을 만들고 이용 시간을 정하면 만료 시 자동으로 연결이 종료됩니다.",
     "release.preview3": "셀룰러 및 데이터 한도",
     "seo.q4": "컴퓨터는 Wi-Fi에 연결한 채 iPhone이 셀룰러를 사용할 수 있나요?",
     "seo.a4": "네. 모바일 작업을 켜면 컴퓨터는 iPhone의 로컬 프록시에 계속 연결됩니다. iPhone은 셀룰러로 전송하며 데이터 한도에 이르면 전달을 멈춥니다."
@@ -1455,13 +1461,13 @@
     "action.appstore": "前往 App Store",
     "action.explore": "讓 Mac 連接更省心",
     "hero.fact1": "一個連接埠，多種協定",
-    "hero.fact2": "裝置與流量，看得見",
+    "hero.fact2": "訪客帳號可設有效期限",
     "hero.fact3": "一次購買，無訂閱",
     "hero.liveTitle": "代理狀態，一目瞭然",
     "hero.liveBody": "裝置、流量與連線證據，盡在掌握。",
     "release.version": "3.2.1 更新預覽",
-    "release.title": "分享代理，掌握權限與流量",
-    "release.body": "給訪客臨時存取權限、選擇哪些網站使用代理，也可為透過行動網路轉送的流量設定上限。",
+    "release.title": "為每位訪客開立臨時代理帳號",
+    "release.body": "為測試或臨時訪客各自開立帳號。每個帳號可設定不同的有效期限，到期自動斷線，也可以隨時暫停或撤銷。",
     "release.card1Title": "給訪客獨立的臨時權限",
     "release.card1Body": "設定訪客可用多久和多少流量，也可隨時暫停或撤銷。",
     "release.card2Title": "選擇哪些網站使用代理",
@@ -1565,7 +1571,7 @@
     "image.purple": "MonoProxy 紫色外觀",
     "image.dark": "MonoProxy 深色外觀",
     "image.mac": "MonoProxy Companion Mac 原生工作台，使用範例資料",
-    "hero.assurance": "無需註冊帳號，代理服務在你的裝置上執行。",
+    "hero.assurance": "無需註冊 MonoProxy，代理服務在你的裝置上執行。",
     "mac.pain1": "位址總要手動填寫",
     "mac.result1": "自動掃描附近的手機代理",
     "mac.solution1": "持續探索同一區域網路中已啟動的 MonoProxy 服務，新增為設定後連接。也能手動輸入位址。",
@@ -1598,7 +1604,7 @@
     "seo.q3": "MonoProxy 是 VPN 還是代理伺服器？",
     "seo.a3": "MonoProxy 是本機 HTTP、HTTPS CONNECT 與 SOCKS 代理伺服器，不提供代管代理或 VPN 網路。用戶端 App 需要使用本機代理位址，或透過相容的桌面代理用戶端連接。",
     "release.preview1": "連線裝置",
-    "release.preview2": "臨時訪客存取",
+    "release.preview2": "三個訪客帳號，各自顯示剩餘時間或已暫停。建立帳號、設定有效時間，到期自動斷線。",
     "release.preview3": "行動網路出口與流量上限",
     "seo.q4": "電腦可以保持 Wi-Fi 連線，讓 iPhone 用行動網路轉送嗎？",
     "seo.a4": "可以。啟用行動辦公網路後，電腦繼續連接 iPhone 的區域網路代理位址。iPhone 透過行動網路轉送，達到上限時停止。"
@@ -1636,6 +1642,13 @@
 
     document.querySelectorAll("[data-href-en]").forEach(element => {
       element.setAttribute("href", element.getAttribute(`data-href-${hrefLanguageKey}`) || element.getAttribute("data-href-en"));
+    });
+
+    document.querySelectorAll("[data-image-en]").forEach(element => {
+      const fallback = selected.startsWith("zh") ? "zh" : "en";
+      const path = element.getAttribute(`data-image-${hrefLanguageKey}`) || element.getAttribute(`data-image-${fallback}`) || element.getAttribute("data-image-en");
+      element.setAttribute(element.tagName === "SOURCE" ? "srcset" : "src", path);
+      if (element.dataset.i18nAlt) element.alt = copy[element.dataset.i18nAlt] || element.alt;
     });
 
     document.querySelectorAll('[data-screen]').forEach(image => {

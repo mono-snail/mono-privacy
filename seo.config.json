@@ -11,7 +11,7 @@
   ],
   "title_key": "metaTitle",
   "description_key": "metaDescription",
-  "social_image": "images/release-321/share-en.jpg",
+  "social_image": "images/release-321/guest-accounts/guest-feature-en.jpg",
   "application": {
     "operatingSystem": "iOS 15 or later",
     "applicationCategory": "DeveloperApplication",
@@ -27,8 +27,11 @@
       "Device traffic and connection diagnostics"
     ]
   },
+  "social_image_alt_key": "release.preview2",
   "social_images": {
-    "zh": "images/release-321/share-zh.jpg",
-    "zh-Hant": "images/release-321/share-zh.jpg"
+    "zh": "images/release-321/guest-accounts/guest-feature-zh.jpg",
+    "zh-Hant": "images/release-321/guest-accounts/guest-feature-zh-hant.jpg",
+    "ja": "images/release-321/guest-accounts/guest-feature-ja.jpg",
+    "ko": "images/release-321/guest-accounts/guest-feature-ko.jpg"
   }
 }
