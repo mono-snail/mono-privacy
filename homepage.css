@@ -77,3 +77,18 @@ section[id]{scroll-margin-top:88px}
 .locale-links a:hover,.locale-links a:focus-visible{text-decoration:underline}
 
 html[lang|="zh"] .hero h1 span{word-break:keep-all}
+
+/* Keep the local proxy and its sharing options together at narrow widths. */
+.hero h1 span{display:block;text-wrap:balance}
+.hero h1 br{display:none}
+html[lang|="zh"] .hero h1 span{word-break:normal}
+html[lang|="zh"] .hero h1{font-size:clamp(30px,4.05vw,58px);line-height:1.22}
+.guest-example{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:24px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.guest-example span{display:grid;align-content:start;gap:4px}
+.guest-example b{font-size:14px;font-weight:500;color:var(--muted)}
+.guest-example strong{font-size:clamp(20px,2vw,28px);letter-spacing:-.025em}
+.release-performance{color:var(--ink);font-size:17px;line-height:1.55;margin:0 0 24px}
+@media(max-width:720px){
+  html[lang|="zh"] .hero h1{font-size:clamp(26px,8.6vw,42px)}
+  .guest-example{grid-template-columns:repeat(2,1fr);gap:14px;padding:18px 0}
+}

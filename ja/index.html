@@ -458,17 +458,17 @@
       <div class="hero-copy">
         <span class="kicker" data-i18n="hero.kicker">iPhone・iPad のための MonoProxy</span>
         <h1>
-          <span data-i18n="hero.line1">iPhone をローカルプロキシに。</span><br>
-          <span class="gradient" data-i18n="hero.line2">HTTP と SOCKS5。</span>
+          <span data-i18n="hero.line1">iPhone 1台で</span><br>
+          <span class="gradient" data-i18n="hero.line2">プロキシを共有</span>
         </h1>
-        <p data-i18n="hero.body">同じネットワークの Mac や Windows PC などを接続。HTTP と SOCKS5 は同じアドレスを使い、通信が始まったことも確認できます。</p>
+        <p data-i18n="hero.body">同じネットワークのパソコンやタブレットでひとつのアドレスを共有。3.2.1 ではゲストごとに利用時間、通信量、上りと下りの速度を設定できます。</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/us/app/monoproxy/id6748090836?ppid=3a2defaf-7841-48f9-b45c-ec305ba267ef&amp;pt=127849696&amp;ct=cpp_home_250&amp;mt=8" target="_blank" rel="noopener" data-i18n="action.appstore">App Store で見る</a>
           <a class="button secondary" href="#mac" data-i18n="action.explore">Mac の接続をもっと簡単に</a>
         </div>
         <div class="hero-facts">
-          <span class="hero-fact"><i></i><span data-i18n="hero.fact1">1つのポートで複数プロトコル</span></span>
-          <a class="hero-fact" href="#latest" data-i18n="hero.fact2">有効期限付きゲストアカウント</a>
+          <span class="hero-fact"><i></i><span data-i18n="hero.fact1">HTTP · SOCKS5</span></span>
+          <a class="hero-fact" href="#latest" data-i18n="hero.fact2">3.2.1 予告 · ゲストごとの制限</a>
           <span class="hero-fact" data-i18n="hero.fact3">買い切り。サブスクなし。</span>
         </div>
         <p class="hero-assurance" data-i18n="hero.assurance">MonoProxy への登録は不要。プロキシは手元のデバイスで動作します。</p>
@@ -482,8 +482,8 @@
           <img src="../images/ios/ios-diagnostics-en.webp" width="960" height="2087" alt="iOS 接続診断：各段階の確認とレポート" fetchpriority="high" decoding="async" data-screen="diagnostics" data-i18n-alt="image.diagnostics">
         </div>
         <div class="live-card">
-          <strong data-i18n="hero.liveTitle">プロキシの状態をひと目で</strong>
-          <span data-i18n="hero.liveBody">デバイス、通信量、接続の確認を一か所に。</span>
+          <strong data-i18n="hero.liveTitle">接続状況をひと目で</strong>
+          <span data-i18n="hero.liveBody">端末ごとの通信量をリアルタイムで確認。</span>
         </div>
       </div>
     </div>
@@ -505,15 +505,21 @@
       <div class="release-head">
         <div>
           <span class="release-version" data-i18n="release.version">3.2.1 の新機能プレビュー</span>
-          <h2 data-i18n="release.title">ゲストごとに一時プロキシアカウント</h2>
+          <h2 data-i18n="release.title">ゲストごとに利用条件を設定</h2>
         </div>
-        <p data-i18n="release.body">テストや一時利用向けに、ゲストごとにアカウントを作成できます。期限が切れると自動で切断され、いつでも一時停止や無効化ができます。</p>
+        <p data-i18n="release.body">同僚やテスターに個別のアカウントを発行し、利用時間と通信量を設定。上りと下りの速度は個別に制限でき、初期設定では無制限です。</p>
       </div>
       <figure class="guest-feature-diagram">
         <picture>
           <source media="(max-width:620px)" srcset="../images/release-321/guest-accounts/guest-feature-portrait-ja.jpg" width="1080" height="1350" data-image-en="../images/release-321/guest-accounts/guest-feature-portrait-en.jpg" data-image-zh="../images/release-321/guest-accounts/guest-feature-portrait-zh.jpg" data-image-zh-hant="../images/release-321/guest-accounts/guest-feature-portrait-zh-hant.jpg" data-image-ja="../images/release-321/guest-accounts/guest-feature-portrait-ja.jpg" data-image-ko="../images/release-321/guest-accounts/guest-feature-portrait-ko.jpg">
           <img src="../images/release-321/guest-accounts/guest-feature-ja.jpg" width="1600" height="900" decoding="async" data-image-en="../images/release-321/guest-accounts/guest-feature-en.jpg" data-image-zh="../images/release-321/guest-accounts/guest-feature-zh.jpg" data-image-zh-hant="../images/release-321/guest-accounts/guest-feature-zh-hant.jpg" data-image-ja="../images/release-321/guest-accounts/guest-feature-ja.jpg" data-image-ko="../images/release-321/guest-accounts/guest-feature-ko.jpg" data-i18n-alt="release.preview2" alt="3つのゲストアカウントに、残り時間または一時停止中の状態を表示。作成時に有効時間を設定すると、期限切れで自動切断されます。">
         </picture>
+        <figcaption class="guest-example">
+          <span><b data-i18n="guest.example">ゲストの設定例</b><strong data-i18n="guest.time">30分間</strong></span>
+          <span><b data-i18n="guest.data">通信量の上限</b><strong>500 MB</strong></span>
+          <span><b data-i18n="guest.up">上りの上限</b><strong>2 Mbps</strong></span>
+          <span><b data-i18n="guest.down">下りの上限</b><strong>10 Mbps</strong></span>
+        </figcaption>
       </figure>
       <div class="release-media">
         <figure>
@@ -525,10 +531,11 @@
           <figcaption data-i18n="release.preview3">モバイル回線と通信量上限</figcaption>
         </figure>
       </div>
+      <p class="release-performance" data-i18n="release.performance">複数端末の同時接続時のデータ転送とメモリ管理を改善しました。</p>
       <div class="release-grid">
         <article class="release-card">
-          <strong data-i18n="release.card1Title">ゲストに一時アクセスを付与</strong>
-          <p data-i18n="release.card1Body">期限と通信量を設定し、いつでも一時停止や取り消しができます。</p>
+          <strong data-i18n="release.card1Title">複数の端末で共有</strong>
+          <p data-i18n="release.card1Body">同じアカウントの端末は通信量と帯域の上限を共有します。アクセスはいつでも一時停止、取り消しができます。</p>
         </article>
         <article class="release-card">
           <strong data-i18n="release.card2Title">プロキシを使うサイトを選択</strong>
@@ -799,21 +806,21 @@
     "nav.guides": "Setup guides",
     "nav.support": "Support",
     "hero.kicker": "MonoProxy for iPhone and iPad",
-    "hero.line1": "Turn your iPhone into a local proxy.",
-    "hero.line2": "HTTP and SOCKS5.",
-    "hero.body": "Connect a Mac, Windows PC or another device on the same network. MonoProxy gives you one address for HTTP and SOCKS5 and shows when traffic starts flowing.",
+    "hero.line1": "One iPhone.",
+    "hero.line2": "A shared local proxy.",
+    "hero.body": "Share one proxy address with computers and tablets on your network. In 3.2.1, set time, data, upload and download limits for each guest.",
     "action.appstore": "View on the App Store",
     "action.explore": "Make Mac setup easier",
-    "hero.fact1": "One port, multiple protocols",
-    "hero.fact2": "Guest accounts with time limits",
+    "hero.fact1": "HTTP · SOCKS5",
+    "hero.fact2": "3.2.1 preview · Guest limits",
     "hero.fact3": "One purchase. No subscription.",
-    "hero.liveTitle": "Your proxy, in view",
-    "hero.liveBody": "Devices, traffic and connection evidence.",
+    "hero.liveTitle": "See who’s connected",
+    "hero.liveBody": "Track live traffic by device.",
     "release.version": "3.2.1 preview",
-    "release.title": "Temporary proxy access for each guest",
-    "release.body": "Create a separate account for each guest. Their connections close when time runs out, and you can pause or revoke access at any time.",
-    "release.card1Title": "Give guests their own access",
-    "release.card1Body": "Set when a guest’s access expires and how much data they can use. Pause or revoke access at any time.",
+    "release.title": "Set limits for each guest",
+    "release.body": "Give each guest an account with its own time and data limits. Set upload and download speeds separately, or leave both unlimited.",
+    "release.card1Title": "One account across devices",
+    "release.card1Body": "Devices using the same guest account share its data and bandwidth limits. Pause or revoke access at any time.",
     "release.card2Title": "Choose which websites use the proxy",
     "release.card2Body": "Create a separate PAC link that sends selected sites through MonoProxy or lets them connect directly.",
     "release.card3Title": "Use cellular with a data limit",
@@ -951,7 +958,13 @@
     "release.preview2": "Three guest accounts, each with its own time limit or paused status. Create an account, set a time limit and let it disconnect automatically.",
     "release.preview3": "Cellular with a data limit",
     "seo.q4": "Can my computer stay on Wi-Fi while the iPhone uses cellular?",
-    "seo.a4": "Yes. With Mobile Work enabled, the computer keeps using the iPhone’s local proxy address. The iPhone requires cellular for outbound proxy traffic and stops forwarding when the traffic limit is reached."
+    "seo.a4": "Yes. With Mobile Work enabled, the computer keeps using the iPhone’s local proxy address. The iPhone requires cellular for outbound proxy traffic and stops forwarding when the traffic limit is reached.",
+    "guest.example": "Example guest",
+    "guest.time": "30 minutes",
+    "guest.data": "Data",
+    "guest.up": "Upload",
+    "guest.down": "Download",
+    "release.performance": "Improved data forwarding and memory management when multiple devices connect at once."
   },
   "zh": {
     "metaTitle": "iPhone 代理服务器：HTTP、SOCKS5 与局域网代理 | MonoProxy",
@@ -963,21 +976,21 @@
     "nav.guides": "配置指南",
     "nav.support": "支持",
     "hero.kicker": "MonoProxy，适用于 iPhone 和 iPad",
-    "hero.line1": "把 iPhone 变成局域网代理。",
-    "hero.line2": "HTTP · SOCKS5",
-    "hero.body": "让同一网络上的 Mac、Windows 电脑或其他设备连进来。HTTP 和 SOCKS5 共用一个地址，有流量通过后就能在手机上确认。",
+    "hero.line1": "一部 iPhone",
+    "hero.line2": "多人共享局域网代理",
+    "hero.body": "同一网络下，电脑和平板共用一个代理地址。3.2.1 可为每位访客设置时长、流量及上传和下载速度。",
     "action.appstore": "前往 App Store",
     "action.explore": "让 Mac 接入更省心",
-    "hero.fact1": "一个端口，多种协议",
-    "hero.fact2": "访客账号可设有效期",
+    "hero.fact1": "HTTP · SOCKS5",
+    "hero.fact2": "3.2.1 预览 · 访客限额与限速",
     "hero.fact3": "一次购买，无订阅",
-    "hero.liveTitle": "代理状态，一眼看清",
-    "hero.liveBody": "设备、流量和连接证据，尽在掌握。",
+    "hero.liveTitle": "谁在用，一眼看清",
+    "hero.liveBody": "随时查看已连接设备和实时流量。",
     "release.version": "3.2.1 更新预览",
-    "release.title": "给每位访客一个临时代理账号",
-    "release.body": "给测试或临时访客单独开账号。每个账号可以设置不同的有效时长，到期自动断开，也可以随时暂停或撤销。",
-    "release.card1Title": "给访客单独的临时权限",
-    "release.card1Body": "设置访客能用多久、能用多少流量，也可以随时暂停或撤销。",
+    "release.title": "按访客设置限额",
+    "release.body": "给同事或测试人员创建独立账号，分别设置有效时长和流量上限。上传、下载可单独限速，默认不限速。",
+    "release.card1Title": "同一账号，多台设备共用",
+    "release.card1Body": "同一访客的设备共享流量额度和带宽上限。你可以随时暂停或撤销访问权限。",
     "release.card2Title": "让指定网站走代理",
     "release.card2Body": "生成一个独立的 PAC 链接，让选中的网站走 MonoProxy，或让它们直接连接。",
     "release.card3Title": "控制蜂窝转发用量",
@@ -1115,7 +1128,13 @@
     "release.preview2": "三个访客账号，各自显示剩余时间或已暂停。创建账号、设置有效时长，到期自动断开。",
     "release.preview3": "蜂窝出口与流量上限",
     "seo.q4": "电脑能继续连 Wi-Fi，让 iPhone 用蜂窝转发吗？",
-    "seo.a4": "可以。启用移动办公网络后，电脑继续连接 iPhone 的局域网代理地址。iPhone 通过蜂窝网络转发，到达上限后停止转发。"
+    "seo.a4": "可以。启用移动办公网络后，电脑继续连接 iPhone 的局域网代理地址。iPhone 通过蜂窝网络转发，到达上限后停止转发。",
+    "guest.example": "访客账号示例",
+    "guest.time": "30 分钟",
+    "guest.data": "流量上限",
+    "guest.up": "上传上限",
+    "guest.down": "下载上限",
+    "release.performance": "优化了多台设备同时连接时的数据转发和内存管理。"
   },
   "ja": {
     "metaTitle": "iPhone プロキシサーバー：HTTP・SOCKS5 | MonoProxy",
@@ -1127,21 +1146,21 @@
     "nav.guides": "設定ガイド",
     "nav.support": "サポート",
     "hero.kicker": "iPhone・iPad のための MonoProxy",
-    "hero.line1": "iPhone をローカルプロキシに。",
-    "hero.line2": "HTTP と SOCKS5。",
-    "hero.body": "同じネットワークの Mac や Windows PC などを接続。HTTP と SOCKS5 は同じアドレスを使い、通信が始まったことも確認できます。",
+    "hero.line1": "iPhone 1台で",
+    "hero.line2": "プロキシを共有",
+    "hero.body": "同じネットワークのパソコンやタブレットでひとつのアドレスを共有。3.2.1 ではゲストごとに利用時間、通信量、上りと下りの速度を設定できます。",
     "action.appstore": "App Store で見る",
     "action.explore": "Mac の接続をもっと簡単に",
-    "hero.fact1": "1つのポートで複数プロトコル",
-    "hero.fact2": "有効期限付きゲストアカウント",
+    "hero.fact1": "HTTP · SOCKS5",
+    "hero.fact2": "3.2.1 予告 · ゲストごとの制限",
     "hero.fact3": "買い切り。サブスクなし。",
-    "hero.liveTitle": "プロキシの状態をひと目で",
-    "hero.liveBody": "デバイス、通信量、接続の確認を一か所に。",
+    "hero.liveTitle": "接続状況をひと目で",
+    "hero.liveBody": "端末ごとの通信量をリアルタイムで確認。",
     "release.version": "3.2.1 の新機能プレビュー",
-    "release.title": "ゲストごとに一時プロキシアカウント",
-    "release.body": "テストや一時利用向けに、ゲストごとにアカウントを作成できます。期限が切れると自動で切断され、いつでも一時停止や無効化ができます。",
-    "release.card1Title": "ゲストに一時アクセスを付与",
-    "release.card1Body": "期限と通信量を設定し、いつでも一時停止や取り消しができます。",
+    "release.title": "ゲストごとに利用条件を設定",
+    "release.body": "同僚やテスターに個別のアカウントを発行し、利用時間と通信量を設定。上りと下りの速度は個別に制限でき、初期設定では無制限です。",
+    "release.card1Title": "複数の端末で共有",
+    "release.card1Body": "同じアカウントの端末は通信量と帯域の上限を共有します。アクセスはいつでも一時停止、取り消しができます。",
     "release.card2Title": "プロキシを使うサイトを選択",
     "release.card2Body": "専用の PAC リンクで、選んだサイトを MonoProxy 経由または直接接続に振り分けます。",
     "release.card3Title": "モバイル回線と通信量上限",
@@ -1279,7 +1298,13 @@
     "release.preview2": "3つのゲストアカウントに、残り時間または一時停止中の状態を表示。作成時に有効時間を設定すると、期限切れで自動切断されます。",
     "release.preview3": "モバイル回線と通信量上限",
     "seo.q4": "パソコンは Wi-Fi のまま、iPhone はモバイル回線を使えますか？",
-    "seo.a4": "はい。モバイル作業を有効にすると、パソコンは iPhone のローカルプロキシに接続したまま、iPhone はモバイル回線で転送します。上限に達すると転送を停止します。"
+    "seo.a4": "はい。モバイル作業を有効にすると、パソコンは iPhone のローカルプロキシに接続したまま、iPhone はモバイル回線で転送します。上限に達すると転送を停止します。",
+    "guest.example": "ゲストの設定例",
+    "guest.time": "30分間",
+    "guest.data": "通信量の上限",
+    "guest.up": "上りの上限",
+    "guest.down": "下りの上限",
+    "release.performance": "複数端末の同時接続時のデータ転送とメモリ管理を改善しました。"
   },
   "ko": {
     "metaTitle": "iPhone 프록시 서버: HTTP·SOCKS5 | MonoProxy",
@@ -1291,21 +1316,21 @@
     "nav.guides": "설정 가이드",
     "nav.support": "지원",
     "hero.kicker": "iPhone 및 iPad용 MonoProxy",
-    "hero.line1": "iPhone을 로컬 프록시로 사용하세요.",
-    "hero.line2": "HTTP와 SOCKS5.",
-    "hero.body": "같은 네트워크의 Mac, Windows PC 또는 다른 기기를 연결하세요. HTTP와 SOCKS5는 하나의 주소를 사용하며 실제 트래픽도 확인할 수 있습니다.",
+    "hero.line1": "iPhone 한 대로",
+    "hero.line2": "로컬 프록시 공유",
+    "hero.body": "같은 네트워크의 컴퓨터와 태블릿에서 프록시 주소 하나를 공유하세요. 3.2.1에서는 게스트별로 시간, 데이터, 업로드 및 다운로드 속도를 설정할 수 있습니다.",
     "action.appstore": "App Store에서 보기",
     "action.explore": "Mac 연결을 더 간편하게",
-    "hero.fact1": "포트 하나로 여러 프로토콜",
-    "hero.fact2": "만료 시간을 정하는 게스트 계정",
+    "hero.fact1": "HTTP · SOCKS5",
+    "hero.fact2": "3.2.1 미리보기 · 게스트별 제한",
     "hero.fact3": "한 번 구매. 구독 없음.",
-    "hero.liveTitle": "프록시 상태를 한눈에",
-    "hero.liveBody": "기기, 트래픽, 연결 확인을 한곳에서.",
+    "hero.liveTitle": "연결 상태를 한눈에",
+    "hero.liveBody": "기기별 트래픽을 실시간으로 확인하세요.",
     "release.version": "3.2.1 업데이트 미리 보기",
-    "release.title": "게스트마다 임시 프록시 계정 만들기",
-    "release.body": "테스트나 임시 사용자마다 계정을 만들 수 있습니다. 계정별로 시간을 정하면 만료 시 연결이 자동으로 끊기며, 언제든 일시 중지하거나 해지할 수 있습니다.",
-    "release.card1Title": "게스트에게 임시 접근 제공",
-    "release.card1Body": "사용 시간과 데이터 한도를 정하고 언제든 일시 정지하거나 취소할 수 있습니다.",
+    "release.title": "게스트마다 다른 이용 한도",
+    "release.body": "동료나 테스터에게 개별 계정을 만들고 사용 시간과 데이터 한도를 정하세요. 업로드와 다운로드 속도는 따로 설정할 수 있으며 기본값은 무제한입니다.",
+    "release.card1Title": "여러 기기에서 계정 공유",
+    "release.card1Body": "같은 계정을 쓰는 기기는 데이터와 대역폭 한도를 공유합니다. 언제든지 접근을 일시 중지하거나 취소할 수 있습니다.",
     "release.card2Title": "프록시를 사용할 웹사이트 선택",
     "release.card2Body": "별도 PAC 링크로 선택한 사이트를 MonoProxy를 거치거나 직접 연결하도록 설정할 수 있습니다.",
     "release.card3Title": "셀룰러로 전송하고 데이터 제한",
@@ -1443,7 +1468,13 @@
     "release.preview2": "게스트 계정 3개에 각각 남은 시간 또는 일시 중지 상태가 표시됩니다. 계정을 만들고 이용 시간을 정하면 만료 시 자동으로 연결이 종료됩니다.",
     "release.preview3": "셀룰러 및 데이터 한도",
     "seo.q4": "컴퓨터는 Wi-Fi에 연결한 채 iPhone이 셀룰러를 사용할 수 있나요?",
-    "seo.a4": "네. 모바일 작업을 켜면 컴퓨터는 iPhone의 로컬 프록시에 계속 연결됩니다. iPhone은 셀룰러로 전송하며 데이터 한도에 이르면 전달을 멈춥니다."
+    "seo.a4": "네. 모바일 작업을 켜면 컴퓨터는 iPhone의 로컬 프록시에 계속 연결됩니다. iPhone은 셀룰러로 전송하며 데이터 한도에 이르면 전달을 멈춥니다.",
+    "guest.example": "게스트 설정 예시",
+    "guest.time": "30분",
+    "guest.data": "데이터 한도",
+    "guest.up": "업로드 한도",
+    "guest.down": "다운로드 한도",
+    "release.performance": "여러 기기가 동시에 연결될 때 데이터 전송 성능과 메모리 관리를 개선했습니다."
   },
   "zh-Hant": {
     "metaTitle": "iPhone 代理伺服器：HTTP、SOCKS5 與區域網路代理 | MonoProxy",
@@ -1455,21 +1486,21 @@
     "nav.guides": "配置指南",
     "nav.support": "支援",
     "hero.kicker": "MonoProxy，適用於 iPhone 與 iPad",
-    "hero.line1": "把 iPhone 變成區域網路代理。",
-    "hero.line2": "HTTP · SOCKS5",
-    "hero.body": "讓同一網路上的 Mac、Windows 電腦或其他裝置連線。HTTP 和 SOCKS5 共用一個位址，有流量通過後即可在手機上確認。",
+    "hero.line1": "一部 iPhone",
+    "hero.line2": "多人共用區域網路代理",
+    "hero.body": "同一網路上的電腦和平板共用一個代理位址。3.2.1 可為每位訪客設定使用時間、流量及上傳和下載速度。",
     "action.appstore": "前往 App Store",
     "action.explore": "讓 Mac 連接更省心",
-    "hero.fact1": "一個連接埠，多種協定",
-    "hero.fact2": "訪客帳號可設有效期限",
+    "hero.fact1": "HTTP · SOCKS5",
+    "hero.fact2": "3.2.1 預覽 · 訪客額度與限速",
     "hero.fact3": "一次購買，無訂閱",
-    "hero.liveTitle": "代理狀態，一目瞭然",
-    "hero.liveBody": "裝置、流量與連線證據，盡在掌握。",
+    "hero.liveTitle": "誰在使用，一目了然",
+    "hero.liveBody": "查看已連線的裝置和即時流量。",
     "release.version": "3.2.1 更新預覽",
-    "release.title": "為每位訪客開立臨時代理帳號",
-    "release.body": "為測試或臨時訪客各自開立帳號。每個帳號可設定不同的有效期限，到期自動斷線，也可以隨時暫停或撤銷。",
-    "release.card1Title": "給訪客獨立的臨時權限",
-    "release.card1Body": "設定訪客可用多久和多少流量，也可隨時暫停或撤銷。",
+    "release.title": "依訪客設定用量上限",
+    "release.body": "為同事或測試人員建立專屬帳號，分別設定有效時間和流量上限。上傳與下載可分別限速，預設不限速。",
+    "release.card1Title": "多部裝置共用一個帳號",
+    "release.card1Body": "同一訪客的裝置共用流量額度和頻寬上限。你可以隨時暫停或撤銷存取權限。",
     "release.card2Title": "選擇哪些網站使用代理",
     "release.card2Body": "產生獨立的 PAC 連結，讓選取的網站使用 MonoProxy 或直接連線。",
     "release.card3Title": "使用行動網路出口並限制流量",
@@ -1607,7 +1638,13 @@
     "release.preview2": "三個訪客帳號，各自顯示剩餘時間或已暫停。建立帳號、設定有效時間，到期自動斷線。",
     "release.preview3": "行動網路出口與流量上限",
     "seo.q4": "電腦可以保持 Wi-Fi 連線，讓 iPhone 用行動網路轉送嗎？",
-    "seo.a4": "可以。啟用行動辦公網路後，電腦繼續連接 iPhone 的區域網路代理位址。iPhone 透過行動網路轉送，達到上限時停止。"
+    "seo.a4": "可以。啟用行動辦公網路後，電腦繼續連接 iPhone 的區域網路代理位址。iPhone 透過行動網路轉送，達到上限時停止。",
+    "guest.example": "訪客帳號範例",
+    "guest.time": "30 分鐘",
+    "guest.data": "流量上限",
+    "guest.up": "上傳上限",
+    "guest.down": "下載上限",
+    "release.performance": "改善多部裝置同時連線時的資料轉送效能與記憶體管理。"
   }
 };
 
