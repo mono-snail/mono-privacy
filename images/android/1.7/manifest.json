@@ -1,0 +1,38 @@
+{
+  "version": "1.7.0",
+  "source": "Compose host render with test data",
+  "screens": {
+    "connection": {
+      "source": "workspace-light",
+      "dimensions": [
+        786,
+        1704
+      ],
+      "sha256": "b472c006674ef191caf0b16aeda4f1f1b41c218464f4361980457ebe7dcd8bf4"
+    },
+    "tools": {
+      "source": "tools-light",
+      "dimensions": [
+        786,
+        1704
+      ],
+      "sha256": "64bd03180f76105b6e133cbe5c316f72bc463cd21e50e4696cb27a60281ac18a"
+    },
+    "activity": {
+      "source": "activity-light",
+      "dimensions": [
+        786,
+        1704
+      ],
+      "sha256": "234b6a31f029e1d4b1ca5c812a5b85fbac907e94ce0e82d887fc3fd276f58e73"
+    },
+    "diagnostics": {
+      "source": "diagnostics-light",
+      "dimensions": [
+        786,
+        1704
+      ],
+      "sha256": "f9ace5550e0e49b0e554cbe737ec22a550e8e85bd4ec1901a4bcd0b5f4de65ae"
+    }
+  }
+}
